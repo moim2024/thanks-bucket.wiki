@@ -1,1 +1,1 @@
-Welcome to the thanks-bucket wiki!
+- [Convention](https://github.com/moim2024/thanks-bucket/wiki/Convention)
