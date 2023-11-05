@@ -2,9 +2,12 @@
 ```bash
 ├── src
 │   ├── components
+│   │   └── shared
 │   ├── hooks
-│   ├── types
-│   └── pages
+│   ├── models
+│   ├── pages
+│   ├── remote
+│   └── styles
 └── 
 ``` 
 
